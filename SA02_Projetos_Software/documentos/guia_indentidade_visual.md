@@ -1,4 +1,5 @@
 # GUIA DE IDENTIDADE VISUAL
+
 ## Projeto: Sistema Web Corporativo – NovaWeb Solutions
 
 **Unidade Curricular:** Projetos de Software  
@@ -14,26 +15,26 @@
 
 ## 1. OBJETIVO
 
-Este guia apresenta as definições visuais que serão utilizadas na criação dos protótipos do sistema web corporativo da NovaWeb Solutions.
+Este guia apresenta as definições visuais utilizadas como referência para a criação dos protótipos do sistema web corporativo da NovaWeb Solutions.
 
 A identidade visual busca transmitir modernidade, organização, delicadeza e profissionalismo, mantendo uma aparência agradável e facilitando a navegação dos usuários.
 
 ## 2. PALETA DE CORES
 
-A paleta será composta por tons claros e neutros, com detalhes em rosa queimado para destacar ações e elementos importantes.
+A paleta é composta por tons claros e neutros, com detalhes em rosa queimado para destacar ações e elementos importantes.
 
 | Cor | Código hexadecimal | Aplicação |
 |---|---|---|
-| Branco quente | #FFFDF9 | Fundo principal das telas. |
-| Bege claro | #EDE1D3 | Áreas secundárias, cartões e divisões. |
-| Rosa queimado | #C98291 | Botões principais, destaques e elementos de interação. |
-| Cinza escuro | #45413F | Textos principais. |
-| Cinza suave | #8B8581 | Textos secundários e informações auxiliares. |
-| Branco | #FFFFFF | Campos, cartões e áreas de contraste. |
+| Branco quente | `#FFFDF9` | Fundo principal das telas. |
+| Bege claro | `#EDE1D3` | Áreas secundárias, cartões e divisões. |
+| Rosa queimado | `#C98291` | Botões principais, destaques e elementos de interação. |
+| Cinza escuro | `#45413F` | Textos principais. |
+| Cinza suave | `#8B8581` | Textos secundários e informações auxiliares. |
+| Branco | `#FFFFFF` | Campos, cartões e áreas de contraste. |
 
 ## 3. TIPOGRAFIA
 
-Serão utilizadas duas famílias tipográficas:
+Foram escolhidas duas famílias tipográficas:
 
 - **DM Serif Display:** utilizada em títulos e elementos de destaque, proporcionando personalidade à interface.
 - **Poppins:** utilizada em textos, campos, botões, menus e informações gerais, garantindo boa legibilidade.
@@ -42,7 +43,7 @@ A combinação busca equilibrar elegância e facilidade de leitura.
 
 ## 4. COMPONENTES VISUAIS
 
-Os componentes deverão manter um padrão entre as três telas.
+Os componentes seguem um padrão visual entre as três telas.
 
 | Componente | Características |
 |---|---|
@@ -52,19 +53,19 @@ Os componentes deverão manter um padrão entre as três telas.
 | Ícones | Estilo simples e consistente. |
 | Menu de navegação | Organização clara e identificação da página atual. |
 | Tabelas | Cabeçalhos destacados, linhas organizadas e boa leitura. |
-| Imagens | Arquivos leves e adequados à identidade visual. |
+| Imagens | Elementos adequados à identidade visual e ao contexto da interface. |
 
 ## 5. ORGANIZAÇÃO DAS INTERFACES
 
-As três telas deverão seguir uma estrutura visual consistente:
+As três telas seguem uma estrutura visual consistente:
 
 - **Login:** apresentação da identidade da empresa, campos de acesso e botão principal.
-- **Perfil de Usuário:** organização das informações pessoais e profissionais em cartões.
+- **Perfil do Usuário:** organização das informações pessoais e profissionais em cartões ou áreas de conteúdo.
 - **Consulta e Tabela:** apresentação dos dados em uma estrutura organizada, com campo de pesquisa em destaque.
 
 ## 6. RESPONSIVIDADE
 
-Os protótipos serão planejados para duas visualizações principais:
+Os protótipos contemplam duas visualizações principais:
 
 **Desktop:**
 - Aproveitamento do espaço horizontal.
@@ -79,11 +80,11 @@ Os protótipos serão planejados para duas visualizações principais:
 - Adaptação das tabelas para facilitar a leitura em telas menores.
 - Navegação simplificada.
 
-A abordagem Mobile-First será considerada durante o planejamento das interfaces.
+A abordagem Mobile-First foi considerada como referência para o planejamento das interfaces.
 
 ## 7. PADRÃO DE USABILIDADE E ACESSIBILIDADE
 
-Para facilitar a utilização do sistema, serão considerados:
+Para facilitar a utilização do sistema, foram definidos os seguintes critérios:
 
 - Contraste adequado entre texto e fundo.
 - Tamanhos de fonte confortáveis para leitura.
@@ -91,10 +92,10 @@ Para facilitar a utilização do sistema, serão considerados:
 - Mensagens de orientação e validação.
 - Espaçamento adequado entre os elementos.
 - Consistência na apresentação dos componentes.
-- Descrições alternativas para imagens informativas.
+- Descrições alternativas para imagens informativas na futura implementação.
 
 ## 8. CONSIDERAÇÕES FINAIS
 
-A identidade visual definida neste documento servirá como referência para a criação dos protótipos de Login, Perfil de Usuário e Consulta e Tabela.
+A identidade visual definida neste documento serviu como referência para a criação dos protótipos de Login, Perfil do Usuário e Consulta e Tabela.
 
-A padronização dos elementos permitirá construir interfaces visualmente consistentes, responsivas e adequadas à proposta do sistema web corporativo da NovaWeb Solutions.
+A padronização dos elementos contribui para a construção de interfaces visualmente consistentes, responsivas e adequadas à proposta do sistema web corporativo da NovaWeb Solutions.

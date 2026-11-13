@@ -1,4 +1,5 @@
 # LEVANTAMENTO DE REQUISITOS
+
 ## Projeto: Sistema Web Corporativo – NovaWeb Solutions
 
 **Unidade Curricular:** Projetos de Software  
@@ -16,13 +17,13 @@
 
 Este documento apresenta o levantamento dos requisitos do sistema web corporativo da NovaWeb Solutions.
 
-O sistema será desenvolvido para oferecer uma interface organizada e intuitiva, permitindo que os usuários realizem o acesso, visualizem suas informações pessoais e consultem dados por meio de tabelas e ferramentas de pesquisa.
+O sistema foi planejado para oferecer uma interface organizada e intuitiva, permitindo que os usuários realizem o acesso, visualizem suas informações pessoais e consultem dados por meio de tabelas e ferramentas de pesquisa.
 
-O planejamento contempla três telas principais: Login, Perfil de Usuário e Consulta e Tabela.
+O planejamento contempla três telas principais: Login, Perfil do Usuário e Consulta e Tabela.
 
 ## 2. OBJETIVO DO SISTEMA
 
-Desenvolver um sistema web corporativo com interfaces modernas, organizadas e responsivas, facilitando o acesso e a consulta de informações pelos usuários.
+Planejar um sistema web corporativo com interfaces modernas, organizadas e responsivas, facilitando o acesso e a consulta de informações pelos usuários.
 
 ## 3. REQUISITOS FUNCIONAIS
 
@@ -39,7 +40,7 @@ Os requisitos funcionais representam as ações e funcionalidades que o sistema 
 
 ## 4. REQUISITOS NÃO FUNCIONAIS
 
-Os requisitos não funcionais definem características de qualidade e funcionamento do sistema.
+Os requisitos não funcionais definem características de qualidade e funcionamento esperadas para o sistema.
 
 | Código | Requisito | Descrição |
 |---|---|---|
@@ -54,7 +55,7 @@ Os requisitos não funcionais definem características de qualidade e funcioname
 
 ### 5.1 Tela de Login
 
-A tela de Login será responsável por permitir a entrada dos usuários no sistema.
+A tela de Login representa o acesso dos usuários ao sistema.
 
 **Elementos previstos:**
 - Identificação visual da empresa.
@@ -65,9 +66,9 @@ A tela de Login será responsável por permitir a entrada dos usuários no siste
 - Link para recuperação de senha.
 - Mensagens de validação e orientação.
 
-### 5.2 Tela de Perfil de Usuário
+### 5.2 Tela de Perfil do Usuário
 
-A tela de Perfil permitirá visualizar as informações relacionadas à conta do usuário.
+A tela de Perfil permite visualizar as informações relacionadas à conta do usuário.
 
 **Elementos previstos:**
 - Foto ou avatar do usuário.
@@ -80,7 +81,7 @@ A tela de Perfil permitirá visualizar as informações relacionadas à conta do
 
 ### 5.3 Tela de Consulta e Tabela
 
-A tela de Consulta e Tabela permitirá visualizar e localizar informações organizadas em registros.
+A tela de Consulta e Tabela permite visualizar e localizar informações organizadas em registros.
 
 **Elementos previstos:**
 - Título da página.
@@ -107,14 +108,14 @@ Serão considerados os seguintes critérios:
 
 ## 7. CRITÉRIOS DE ACEITAÇÃO
 
-O planejamento das interfaces será considerado adequado quando:
+Os protótipos serão considerados adequados quando:
 
 1. As três telas estiverem representadas nos protótipos.
 2. Os elementos principais de cada tela estiverem presentes.
 3. A navegação entre as telas estiver planejada.
 4. As versões Desktop e Mobile estiverem organizadas.
 5. A identidade visual estiver padronizada.
-6. Os protótipos estiverem revisados e prontos para encaminhamento à implementação.
+6. Os protótipos estiverem revisados e preparados para encaminhamento à implementação.
 
 ## 8. CONSIDERAÇÕES FINAIS
 
